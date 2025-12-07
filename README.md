@@ -46,7 +46,7 @@ The paper_analysis/ folder contains the R scripts used to generate the figures a
 
 * Note on Data Availability: Due to privacy restrictions prior to publication, the full raw dataset used for the analysis is not included in this repository.
 
-The scripts are provided for reference and transparency.
+The scripts are provided for reference.
 
 Users can adapt TOPAZ_paper_analysis.R to their own datasets by matching the column names.
 
