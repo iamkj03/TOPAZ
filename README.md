@@ -41,16 +41,29 @@ renv::restore()
 
 3. Click the 'Run App' button.
 
+## Bundled Example Data
+The bundled `www/for_app.RData` file contains an R object named `hoi` with the
+columns `P63`, `CK5`, `X`, `Y`, `raw_id`, and `SS`. The `P63` and `CK5` columns
+contain nuclear mean-intensity measurements (`Mean.Nuc.P63` and
+`Mean.Nuc.CK5`) for the corresponding epithelial cells in the manuscript
+analysis. Cell coordinates, cell identifiers, and tissue-core identifiers are
+also included.
+
+The example contains 650,515 epithelial-cell records from 752 tissue cores and
+is formatted for testing the application; it is not the complete cohort-level
+analysis object. The manuscript analysis used `K = 3` for p63 and `K = 2` for
+CK5. The example cutoffs shown in the application (p63 = 9.05 and CK5 = 8.02)
+were obtained from the fitted mixtures for this example dataset.
+
 ## Paper Analysis & Reproducibility
 The paper_analysis/ folder contains the R scripts used to generate the figures and statistics reported in our manuscript.
 
-* Note on Data Availability: Due to privacy restrictions prior to publication, the full raw dataset used for the analysis is not included in this repository.
-
-The scripts are provided for reference.
+The scripts are provided for reference and transparency.
 
 Users can adapt TOPAZ_paper_analysis.R to their own datasets by matching the column names.
 
-For access to the original dataset used in the paper, please contact the corresponding author.
+Data from the same cohort used in the downstream analyses are available through
+the [Prostate-Trimod Zenodo record](https://zenodo.org/records/18209419).
 
 ## Citation
 If you use TOPAZ in your research, please cite:
